@@ -6,7 +6,7 @@ CNSites | 国内站点以及公知CDN服务器 | 直连 | **直连**， 代理 |
 CNSitesMedia | 中国国内音视频站点 | 直连 | **直连**， 代理 |  
 CNSitesMediaNeteaseMusic | 中国国内音视频站点-网易云音乐 | 直连 | **直连**， 代理 |  
 CNSitesApple | 国内站点-苹果中国 | 直连 | **直连**， 代理 |  
-CNSitesApple | 国内站点-谷歌中国 | 直连 | **直连**， 代理 |  
+CNSitesGoogle | 国内站点-谷歌中国 | 直连 | **直连**， 代理 |  
 OverseasSitesMedia | 海外音视频站点 | 代理 | **代理**， 直连 |   
 OverseasSitesMediaNetflix | 海外音视频站点-Netflix | 代理 | **代理**， 直连 |  
 OverseasSitesSpeedtest | 海外测速站点 | 代理 | **代理**， 直连 |  
